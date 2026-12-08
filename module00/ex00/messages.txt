@@ -1,0 +1,58 @@
+MESSAGE 1
+- Tool used:claude.ai
+
+- Original prompt:write me an email for my boss
+
+- Result:claude did not write an email.it say I can draft that, but I need to know what it's about. A few quick details will make it useful:
+
+Purpose: What's the email for? (e.g., requesting time off, giving a project update, asking for a raise, flagging a problem, resigning, following up on something)
+Key details: Any dates, numbers, or specifics that should be included?
+Tone: Formal, friendly, or somewhere in between?
+
+If you'd rather not explain, just tell me the topic in a sentence and I'll take it from there.
+
+
+
+- Improved prompt: I'm a project manager at Lumio, a 40-person lamp company moving its HQ to Magrathea in 5 weeks. Write a short, polite email to my manager Marek asking how the move will work: exact date and time, what each employee must prepare, and what costs are covered. Keep it under 150 words, professional but friendly, with a clear subject line.
+
+
+- Result: claude wrote a short, polite email to Marek asking for the moving date and time, what each employee must prepare, and which expenses the company covers. It was under 150 words and friendly.
+
+
+- What made the difference:Giving my role, the situation, the exact questions and the constraints (length, tone) made the email specific and usable instead of a generic question.
+
+
+
+
+MESSAGE 2
+- Tool used:claude.ai
+
+- Original prompt:dinner idea
+
+- Result:He suggested a random dinner that is not suitable for the number of people and did not ask what is suitable for them And he didn't ask how long the preparation time is.
+
+- Improved prompt:I need a dinner for 4 people (2 adults, 2 children aged 9 and 6). We're surrounded by moving boxes, so it must take under 30 minutes, use one pot or pan, and need only basic ingredients. Give me 3 ideas in a list with prep times.
+
+
+- Result:suggests three quick dinner ideas for a family of four: cheesy tomato pasta (25 minutes), chicken fried rice with eggs and vegetables (20 minutes), and sausage with potatoes (25 minutes). All meals require only one pot or pan, use basic ingredients, and are suitable for children.
+
+
+- What made the difference:Giving the household size, the children's ages, the time limit, the one-pan constraint and the format turned a vague question into a practical plan.
+
+
+
+
+MESSAGE 3
+- Tool used:claude.ai
+
+- Original prompt:explain pensions
+
+- Result:gave a general explanation of pensions (definition, how they work, types of pensions) with Arabic translations, a vocabulary table and a practice question. It was not adapted to any audience.
+
+
+- Improved prompt:Explain pensions to my 9-year-old who asks why grandma doesn't work anymore. Use simple words and one short everyday analogy, in under 100 words, in a warm tone.
+
+- Result:claude explained in simple words that grandma is retired and receives a pension, using a piggy bank analogy, in a warm tone and about 100 words.
+
+
+- What made the difference:Naming the audience (a 9-year-old), the real question and the constraints (simple words, one analogy, word limit, tone) made the explanation fit the child instead of being a generic definition.
